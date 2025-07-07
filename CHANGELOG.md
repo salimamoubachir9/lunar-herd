@@ -3,3 +3,4 @@
 - 2025-07-04: add metadata generation script
 - 2025-07-04: add batch mint support
 - 2025-07-04: fix mint logic edge case
+- 2025-07-07: add security notes
