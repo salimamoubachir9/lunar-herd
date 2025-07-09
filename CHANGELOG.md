@@ -6,3 +6,4 @@
 - 2025-07-07: add security notes
 - 2025-07-07: fix royalty calculation
 - 2025-07-09: fix mint logic edge case
+- 2025-07-09: improve error handling in deploy script
