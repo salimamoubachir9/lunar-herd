@@ -7,3 +7,4 @@
 - 2025-07-07: fix royalty calculation
 - 2025-07-09: fix mint logic edge case
 - 2025-07-09: improve error handling in deploy script
+- 2025-07-09: add metadata generation script
