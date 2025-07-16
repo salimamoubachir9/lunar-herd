@@ -9,3 +9,4 @@
 - 2025-07-09: improve error handling in deploy script
 - 2025-07-09: add metadata generation script
 - 2025-07-16: tweak gas limits in config
+- 2025-07-16: fix royalty calculation
