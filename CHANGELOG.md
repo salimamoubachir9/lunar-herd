@@ -11,3 +11,4 @@
 - 2025-07-16: tweak gas limits in config
 - 2025-07-16: fix royalty calculation
 - 2025-07-17: fix nonce handling in mint
+- 2025-07-19: add tests for the allowlist
